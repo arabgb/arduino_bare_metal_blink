@@ -1,0 +1,7 @@
+CompileFlags:
+  Compiler: /usr/bin/avr-gcc
+  Add:
+    - -xc
+    - --target=avr
+    - -mmcu=atmega328p
+    - -DF_CPU=16000000UL
